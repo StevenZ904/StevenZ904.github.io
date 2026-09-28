@@ -7,7 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am a third-year PhD student in Computer Science at [Arizona State University](https://www.asu.edu/), co-advised by [Prof. Chitta Baral](https://search.asu.edu/profile/231973) and [Prof. Ruoyu Wang](https://ruoyuwang.me/). I expect to complete my PhD in Fall 2027.
+I am a third-year PhD student in Computer Science at [Arizona State University](https://www.asu.edu/), co-advised by [Dr. Chitta Baral](https://search.asu.edu/profile/231973) and [Dr. Ruoyu Wang](https://ruoyuwang.me/). I expect to complete my PhD in Fall 2027.
+
+I also work closely with [Dr. Adam Doupé](https://adamdoupe.com/), [Dr. Yan Shoshitaishvili](https://yancomm.net/), and [Dr. Tiffany Bao](https://www.tiffanybao.com/).
 
 [Download my CV (PDF)](/files/Zehua_Zhang_CV.pdf).
 
